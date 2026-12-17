@@ -4,6 +4,8 @@ A responsive React/TypeScript application for fishermen, boat owners, family mem
 
 The default operating area is Bosaso, Bari, Somalia, with the map centered on the northern Bari coast covering Bosaso, Qandala, and Caluula. The weather forecast uses Bosaso coordinates; GPS records still use the device's actual permitted location.
 
+For a team/interviewer overview, implementation boundaries, production-readiness checklist, and recommended screenshots, see [System Documentation](docs/SYSTEM_DOCUMENTATION.md).
+
 ## Technology
 
 - React 19, TypeScript, Vite
